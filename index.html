@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Letohrádek Hvězda: 3D model a virtuální prohlídka</title>
+<meta name="description" content="Renesanční letohrádek v Praze: historie, podklady, 3D model a virtuální prohlídka.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@500;600&family=Source+Sans+3:wght@400;600&display=swap">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/4.4.0/model-viewer.min.js"></script>
+</head>
+<body>
+<nav><strong>Letohrádek Hvězda</strong><a href="#model">3D model</a><a href="#o-stavbe">O stavbě</a><a href="#historie">Historie</a><a href="#podklady">Podklady</a><a href="#tvorba">Jak vznikl model</a><a href="prohlidka.html">Prohlídka</a></nav>
+<header class="hero"><div>
+<h1>Letohrádek Hvězda</h1>
+<p>Renesanční stavba ve tvaru šesticípé hvězdy uprostřed obory v pražské Liboci.</p>
+<a class="tlacitko" href="prohlidka.html">Spustit virtuální prohlídku</a>
+</div></header>
+<div class="okenice" aria-hidden="true"></div>
+<main>
+<section id="model"><h2>3D model</h2>
+<model-viewer src="assets/hvezda.glb" alt="3D model Letohrádku Hvězda" camera-controls touch-action="pan-y" environment-image="neutral" exposure="0.8" shadow-intensity="1"></model-viewer>
+<p>Tažením model otočíte, kolečkem nebo dvěma prsty ho přiblížíte.</p></section>
+
+<section id="o-stavbe"><h2>O stavbě</h2>
+<p>Hvězda patří k nejoriginálnějším dílům renesanční architektury v Čechách. Nechal ji postavit arcivévoda Ferdinand Tyrolský, český místodržící, který se o architekturu živě zajímal a podobu stavby sám navrhl. Provedení měli na starosti stavitelé královského dvora, mimo jiné Giovanni Maria Aostalli a Giovanni Lucchese, později pod vedením Bonifáce Wohlmuta.</p>
+<p>Letohrádek sloužil k odpočinku po lovu, k slavnostem a k reprezentaci. Zvenku působí střízlivě: hladké bílé fasády, pravidelná okna a vysoká střecha. O to bohatší je vnitřek se štukovou výzdobou, která patří k nejcennějším svého druhu ve střední Evropě.</p>
+<div class="fakta"><article><h3>Hvězda o průměru 40 metrů</h3><p>Půdorys tvoří šesticípá hvězda, vzniklá ze dvou protínajících se trojúhelníků. Vykládá se jako spojení protikladných sil v rovnováze.</p></article><article><h3>Čtyři patra, čtyři živly</h3><p>Sklepení má představovat zemi, přízemí vodu, první patro vzduch a nejvyšší patro pod střechou oheň.</p></article><article><h3>334 štukových polí</h3><p>Strop v přízemí zdobí výjevy z antické mytologie, zvířata a ornamenty. Uprostřed je Aeneas, kterého obklopuje šest polí zrcadla ctností.</p></article><article><h3>Legenda o Filipině</h3><p>Vypráví se, že arcivévoda stavbu určil své tajné manželce Filipině Welserové. Jde o pověst, ne o doložený účel.</p></article><article><h3>Víno ve sklepení</h3><p>V suterénu býval vinný sklep, který zásoboval hodovní tabuli.</p></article></div></section>
+
+<section id="historie"><h2>Historie</h2><ol class="osa"><li><time>30. léta 16. století</time><span>Ferdinand I. zakládá na Bílé hoře loveckou oboru.</span></li><li><time>1555</time><span>Jeho syn, arcivévoda Ferdinand Tyrolský, zahajuje stavbu letohrádku podle vlastního návrhu.</span></li><li><time>1556–1560</time><span>Italští mistři zdobí interiéry štukem.</span></li><li><time>1620</time><span>V okolí obory se odehrává bitva na Bílé hoře.</span></li><li><time>1779–1874</time><span>Letohrádek slouží jako sklad střelného prachu.</span></li><li><time>1948–1951</time><span>Obnova podle projektu architekta Pavla Janáka.</span></li><li><time>1951–1996</time><span>V budově sídlí muzeum Aloise Jiráska a Mikoláše Alše.</span></li><li><time>1962</time><span>Letohrádek se stává národní kulturní památkou.</span></li><li><time>2000</time><span>Po dalších opravách se znovu otevírá veřejnosti.</span></li></ol></section>
+
+<section id="podklady"><h2>Podklady k modelování</h2>
+<div class="galerie">
+<figure><img src="assets/pudorys.jpg" alt="Půdorys letohrádku" onerror="this.parentNode.remove()"><figcaption>Půdorys, <a href="https://ceskadigitalniknihovna.cz/view/uuid:78ff54e0-fb5a-11dc-9cf2-000d606f5dc6?page=uuid:4db49750-fbdc-11dc-812e-000d606f5dc6">Česká digitální knihovna</a></figcaption></figure>
+
+</div>
+<h3>Data a převzaté prvky</h3>
+<ul><li>Ortofoto a výškový model DMR 5G: © ČÚZK</li><li>Budovy a cesty: © přispěvatelé OpenStreetMap (ODbL)</li><li>Stromy: <a href="https://vinish.dev/free-3d-models/broadleaf-trees">vinish.dev</a> (CC BY 4.0)</li><li>Textury: ambientCG a Poly Haven (CC0)</li></ul></section>
+
+<section id="tvorba"><h2>Jak vznikl model</h2>
+<p>Budova byla vymodelována ve SketchUpu podle půdorysu a fotografií. Terén pochází z výškového modelu DMR 5G, barvy okolí a jednoduché bloky budov byly připraveny v QGIS a převedeny pluginem Qgis2threejs. Stromy jsou ve scéně vloženy jako opakované komponenty.</p>
+<p>Panoramata byla vyrenderována z 3D scény a spojena v knihovně Photo Sphere Viewer, model na této stránce zobrazuje knihovna model-viewer. Při přípravě kódu, skriptů, textů a části textur pomáhala umělá inteligence Claude.</p></section>
+
+<section><h2>Zdroje textů</h2><ul><li><a href="https://cs.wikipedia.org/wiki/Hv%C4%9Bzda_(letohr%C3%A1dek)">Wikipedie: Hvězda (letohrádek)</a></li><li><a href="https://www.prague.eu/cs/objekt/mista/596/pamatnik-narodniho-pisemnictvi-letohradek-hvezda">prague.eu</a></li><li><a href="https://cesky.radio.cz/letohradek-hvezda-8615996">Český rozhlas, Radio Prague</a></li><li><a href="https://virtualni.praha.eu/nocni/letohradek-hvezda">Praha virtuální</a></li><li><a href="http://www.kultura.cz/profile/5152-letohradek-hvezda">Kultura.cz</a></li><li><a href="https://bezpecnostniprupravadeti.praha.eu/documents/d/portalzp/brozura_c_6_obora_hvezda_pdf_2017_2536484">Brožura Obora Hvězda</a></li></ul></section>
+</main>
+<footer>Semestrální práce, Vizualizace a distribuce prostorových dat (155YDPD). Karel Jirsa, 2026.</footer>
+</body></html>

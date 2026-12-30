@@ -1,0 +1,30 @@
+:root { --bridlice:#2d3f54; --cervena:#a82622; --omitka:#f3f1ea; --les:#2f4a34; }
+html { scroll-behavior: smooth; scroll-padding-top: 60px; }
+body { margin:0; font:18px/1.65 "Source Sans 3",sans-serif; color:#1f252b; background:#fff; }
+h1,h2,h3 { font-family:"EB Garamond",Georgia,serif; line-height:1.15; }
+h2 { font-size:2.1rem; color:var(--bridlice); margin:0 0 .6em; }
+h3 { font-size:1.35rem; margin:0 0 .3em; }
+a { color:var(--cervena); }
+a:focus-visible { outline:3px solid #f0ab00; }
+nav { position:sticky; top:0; z-index:10; display:flex; flex-wrap:wrap; gap:6px 22px; padding:12px 24px; background:var(--bridlice); }
+nav a, nav strong { color:#fff; text-decoration:none; }
+nav strong { margin-right:auto; }
+.hero { min-height:62vh; display:flex; align-items:flex-end; color:#fff; background:linear-gradient(transparent 30%,rgba(15,25,35,.85)),url("assets/uvod.jpg") center/cover, var(--les); }
+.hero div { width:100%; max-width:920px; margin:0 auto; padding:40px 24px; }
+.hero h1 { font-size:clamp(2.6rem,8vw,5rem); margin:0; }
+.tlacitko { display:inline-block; padding:12px 22px; background:var(--cervena); color:#fff; text-decoration:none; }
+.okenice { height:28px; background:conic-gradient(from 45deg,#fff 90deg,var(--cervena) 0 180deg,#fff 0 270deg,var(--cervena) 0) 0 0/28px 28px; }
+main { max-width:920px; margin:0 auto; padding:0 24px; }
+section { padding:48px 0; border-bottom:1px solid #ddd; }
+model-viewer { width:100%; height:560px; max-height:75vh; background:linear-gradient(#cdd9e5,var(--omitka)); }
+.fakta { columns:2 300px; column-gap:40px; }
+.fakta article { break-inside:avoid; border-top:3px solid var(--bridlice); padding-top:10px; margin-bottom:20px; }
+.osa { list-style:none; padding:0; }
+.osa li { display:grid; grid-template-columns:190px 1fr; gap:16px; padding:10px 0; border-bottom:1px dotted #bbb; }
+.osa time { font-weight:600; color:var(--cervena); }
+.galerie { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:20px; }
+figure { margin:0; }
+img { max-width:100%; }
+figcaption { font-size:15px; color:#555; }
+footer { padding:30px 24px; background:var(--bridlice); color:#fff; text-align:center; }
+@media (max-width:560px) { .osa li { grid-template-columns:1fr; gap:0; } nav strong { width:100%; } }

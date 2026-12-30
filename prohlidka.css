@@ -1,0 +1,10 @@
+body { margin: 0; font-family: "Segoe UI", Arial, sans-serif; }
+header { height: 54px; display: flex; align-items: center; justify-content: space-between; padding: 0 24px; background: #2b3a4a; color: #fff; }
+h1 { margin: 0; font-size: 22px; }
+header a { color: #fff; }
+#viewer { width: 100%; height: calc(100vh - 54px); }
+.znacka { display: block; width: 28px; height: 28px; border: 3px solid #fff; border-radius: 50%; background: #f0ab00; color: #1f2a2e; font: bold 16px/28px Georgia, serif; text-align: center; cursor: pointer; }
+#poloha { position: fixed; top: 60px; left: 10px; z-index: 100; background: #fff; padding: 6px 10px; }
+header { border-bottom: 5px solid #a82622; }
+.psv-panel-content h2 { font-family: Georgia, serif; line-height: 1.2; }
+.psv-panel-content p { line-height: 1.6; }
