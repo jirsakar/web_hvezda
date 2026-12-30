@@ -35,7 +35,7 @@ const viewer = new Viewer({
   navbar: ["zoom", "move", "gallery", "markersList", "description", "caption", "fullscreen"],
   plugins: [
     MarkersPlugin,
-    ...(sMapou ? [[MapPlugin, { size: "200px", position: "bottom left", defaultZoom: 30 }]] : []),
+    ...(sMapou ? [[MapPlugin, { size: window.innerWidth < 600 ? "110px" : "200px", position: "bottom left", defaultZoom: window.innerWidth < 600 ? 20 : 30 }]] : []),
     [CompassPlugin, { size: "100px", position: "top right" }],
     [GalleryPlugin, { thumbnailSize: { width: 160, height: 80 } }],
     [VirtualTourPlugin, {

@@ -8,3 +8,9 @@ header a { color: #fff; }
 header { border-bottom: 5px solid #a82622; }
 .psv-panel-content h2 { font-family: Georgia, serif; line-height: 1.2; }
 .psv-panel-content p { line-height: 1.6; }
+@media (max-width: 600px), (max-height: 500px) {
+  .psv-map:not(.psv-map--maximized) {
+    width: 110px !important;
+    height: 110px !important;
+  }
+}

@@ -27,7 +27,7 @@ const obsah = {
         "pitch": "7deg",
         "nadpis": "Stavba ve tvaru hvězdy",
         "text": [
-          "Letohrádek vznikl od roku 1555 pro arcivévodu Ferdinanda Tyrolského, českého místodržícího, který jeho podobu sám navrhl.",
+          "Letohrádek vznikal od roku 1555 pro arcivévodu Ferdinanda Tyrolského, českého místodržícího, který jeho podobu sám navrhl.",
           "Půdorys tvoří šesticípá hvězda o průměru přibližně 40 metrů. Stavbu vedli dvorní stavitelé, mimo jiné Giovanni Maria Aostalli, Giovanni Lucchese a Bonifác Wohlmut.",
           "Sloužil k odpočinku po lovu, k slavnostem a k reprezentaci. Jednoduché bílé fasády kontrastují s bohatě zdobeným vnitřkem."
         ],
@@ -63,8 +63,8 @@ const obsah = {
         "pitch": "12deg",
         "nadpis": "Od slavností k prachárně",
         "text": [
-          "Renesanční letohrádek nesloužil jen zábavě panovníků. V suterénu býval vinný sklep, který zásoboval hodovní tabuli.",
-          "V letech 1779–1874 budovu využívala armáda jako sklad střelného prachu. Reprezentativní stavba se tak téměř na sto let stala vojenským objektem."
+          "Renesanční letohrádek nesloužil jen zábavě panovníků. V suterénu býval pravděpodobně vinný sklep, který zásoboval hodovní tabuli.",
+          "V letech 1785–1874 budovu využívala armáda jako sklad střelného prachu. Reprezentativní stavba se tak téměř na devadesát let stala vojenským objektem."
         ]
       }
     ]
@@ -114,8 +114,8 @@ const obsah = {
           "Dne 8. listopadu 1620 se nedaleko obory střetlo stavovské vojsko krále Fridricha Falckého, vedené Kristiánem z Anhaltu, s armádou císaře Ferdinanda II. a Katolické ligy pod velením Buquoye a Tillyho.",
           "Bitva trvala jen asi hodinu a skončila porážkou stavů. Znamenala konec českého stavovského povstání a na dlouho změnila politické i náboženské poměry v zemi."
         ],
-        "obrazek": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Battle_of_White_Mountain_(by_Peter_Snayers).jpg?width=900",
-        "popisek": "Peter Snayers: Bitva na Bílé hoře, volné dílo"
+        "obrazek": "https://commons.wikimedia.org/wiki/Special:FilePath/Posledn%C3%AD_odpor_Moravan%C5%AF_na_B%C3%ADl%C3%A9_ho%C5%99e_(J._Scheiwl,_%C4%8Cesko-moravsk%C3%A1_kronika,_1881).png?width=900",
+        "popisek": "J. Scheiwl: Poslední odpor Moravanů na Bílé hoře, 1881"
       }
     ]
   }
