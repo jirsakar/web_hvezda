@@ -1,0 +1,3 @@
+hvezda.glb  (jen budova, bez stromů a terénu)
+panoramata a náhledy z nástroje: nazev.jpg, nazev_nahled.jpg, mapa.jpg
+podklad1.jpg, podklad2.jpg, foto_vchod.jpg, foto_strecha.jpg
